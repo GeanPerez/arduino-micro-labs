@@ -1,0 +1,6 @@
+board_manager:
+  additional_urls: []
+directories:
+  data: /Users/geanperez/Library/Arduino15
+  downloads: /Users/geanperez/Library/Arduino15/staging
+  user: /Users/geanperez/Downloads/Arduino

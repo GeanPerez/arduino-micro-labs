@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.hex
+*.elf
+*.eep
+
+# Arduino IDE
+*.ino.bak
+
+# macOS
+.DS_Store
+
+# Archives (duplica contenido del repo)
+proyecto.zip
+
+# Symlinks locales de librerías
+libraries/SevSeg
